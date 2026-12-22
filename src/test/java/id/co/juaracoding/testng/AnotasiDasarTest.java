@@ -6,11 +6,17 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.Test;
 
 public class AnotasiDasarTest {
 
     private Kalkulator kalkulator;
+
+    @BeforeSuite
+    public void genToken() {
+        // ambil token
+    }
 
     // Jalan sekali sebelum test pertama di kelas ini
     @BeforeClass

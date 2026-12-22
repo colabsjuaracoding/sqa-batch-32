@@ -6,6 +6,7 @@
     <test name="TestAnotasiDasar">
         <classes>
             <class name="id.co.juaracoding.testng.AnotasiDasarTest"/>
+            <class name="id.co.juaracoding.testng.TestKalkulator"/>
         </classes>
     </test>
 
