@@ -1,0 +1,17 @@
+# Folder dokumen internal/teknis
+tech-document
+
+# File kredensial & environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# File data sensitif (misal: Excel data resmi peserta JuaraCoding)
+*.xlsx
+*.xls
+*.csv
+
+# Build output Maven
+target/
